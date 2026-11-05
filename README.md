@@ -5,16 +5,16 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 B.Tech CSE @ SRM Institute of Science and Technology (2024–2028)
-- 💻 Currently working as **Software Intern at @HCL Tech**
-- 🧠 Solved **250+ problems on LeetCode**
-- 🔭 Building backend systems with **Java & Spring Boot**
-- 🌱 Exploring **Machine Learning** and **MLOps**
-- 📫 Reach me at **s.vaibhav15656@gmail.com**
+- B.Tech CSE @ SRM Institute of Science and Technology (2024–2028)
+- Currently working as **Software Intern at @HCL Tech**
+- Solved **250+ problems on LeetCode**
+- Building backend systems with **Java & Spring Boot**
+- Exploring **Machine Learning** and **MLOps**
+- Reach me at **s.vaibhav15656@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -26,7 +26,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=svaibhav15656-create&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
@@ -39,7 +39,7 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech |
 |--------|-------------|------|
